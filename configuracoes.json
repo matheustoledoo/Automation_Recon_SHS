@@ -1,0 +1,25 @@
+{
+    "arquivo_excel": "C:/Users/z0058d8y/OneDrive - Siemens Healthineers/Documents/reconciliations prueba/Reconciliation BR - FY26EXX.xlsm",
+    "pasta_temporaria": "C:\\CTEMP",
+    "usuario_variante": "CZX4794",
+    "variantes": [
+        {
+            "nome_variante": "/RECON_BR_1",
+            "descricao": "BALANCETE 0L USD",
+            "aba_excel": "f.01_USD",
+            "arquivo_temp": "RECON_BR_1_USD.xlsx"
+        },
+        {
+            "nome_variante": "/RECON_BR_2",
+            "descricao": "BALANCETE 0L BRL",
+            "aba_excel": "f.01_BRL",
+            "arquivo_temp": "RECON_BR_2_BRL.xlsx"
+        },
+        {
+            "nome_variante": "/RECON_BR_3",
+            "descricao": "BALANCETE ZS BRL",
+            "aba_excel": "f.01_ZS_BRL",
+            "arquivo_temp": "RECON_BR_3_ZS.xlsx"
+        }
+    ]
+}
